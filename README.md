@@ -1,59 +1,37 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,30:0a0e1a,60:0d1117,100:111827&height=280&section=header&text=rhriaziev&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=───%20software%20developer%20───&descSize=14&descColor=4a5568&descAlignY=73&stroke=1a2744&strokeWidth=2" width="100%"/>
-
+  <img src="./assets/header.svg" width="100%" alt="rhriaziev" />
 </div>
 
 <br/>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1200&color=4f8ef7&center=true&vCenter=true&width=500&lines=Python+·+JavaScript+·+C%2B%2B+·+C%23;Building+bots+%26+automation+tools;Telegram+API+enthusiast;Always+learning%2C+always+building)](https://git.io/typing-svg)
-
-</div>
-
-<br/>
-
----
-
-<table align="center" border="0" cellspacing="0" cellpadding="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="55%" valign="top">
+<td width="56%" valign="top">
 
-### `$ whoami`
+### whoami
 
 ```yaml
-
-
-
 name:      Roman
 age:       18
 role:      software developer
+timezone:  UTC+3
 languages: [Python, JavaScript, C++, C#]
-focus:
-  - telegram bots
-  - working with APIs
-  - open source
-  - websites
-  - gamedev
-  - automation tools
-learning:  C#, Go
+learning:  [C#, Go]
 ```
 
 </td>
-<td width="5%"></td>
-<td width="40%" valign="top">
+<td width="44%" valign="top">
 
-### `$ uptime`
+### focus
 
-```
-status: online ···················
-
-🌙  timezone   UTC+3
-⚡  status     coding
-📦  projects   2 public
-🔭  learning   C#, Go
-🎮  hobby      gamedev
+```yaml
+areas:
+  - desktop utilities
+  - telegram bots
+  - APIs & automation
+  - websites
+  - gamedev
+  - open source
 ```
 
 </td>
@@ -62,61 +40,55 @@ status: online ···················
 
 <br/>
 
----
-
-### `$ cat languages.txt`
-
-<br/>
+### Stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,cpp,cs&theme=dark&perline=4" />
-
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,cs&theme=dark&perline=4" alt="Languages: Python, JavaScript, C++, C#" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,react,github,linux,postman&theme=dark&perline=6" alt="Tools: VS Code, Git, React, GitHub, Linux, Postman" />
 </div>
 
 <br/>
 
----
+### Projects
 
-### `$ cat tools.txt`
+<table width="100%" border="0" cellspacing="0" cellpadding="12">
+<tr>
+<td width="50%" valign="top">
+
+**[Frame](https://github.com/rhriaziev/Frame)** · `C#`
+<br/>
+Windows game graphics preset tuner and live frametime telemetry HUD.
+
+</td>
+<td width="50%" valign="top">
+
+**[MusicSearchBot](https://github.com/rhriaziev/MusicSearchBot)** · `Python`
+<br/>
+Telegram bot for searching and downloading tracks via Spotify & SoundCloud.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[GetCalorieBot](https://github.com/rhriaziev/GetCalorieBot)** · `Python`
+<br/>
+Telegram bot for tracking daily calories.
+
+</td>
+<td width="50%" valign="top">
+
+**[Bear-Open](https://github.com/rhriaziev/Bear-Open)** · `Python`
+<br/>
+Audio-triggered game launcher reacting to claps or can-opening sounds.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,git,react,github,linux,postman&theme=dark&perline=6" />
-
-</div>
-
-<br/>
-
----
-
-### `$ ls projects/`
-
-<br/>
-
-<div align="center">
-
-**[MusicSearchBot](https://github.com/rhriaziev/MusicSearchBot)** — Telegram bot for searching and downloading music via Spotify & SoundCloud · `Python`<br/>
-**[GetCalorieBot](https://github.com/rhriaziev/GetCalorieBot)** — Telegram bot for calorie counting · `Python`
-</div>
-
-<br/>
-
----
-
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=rhriaziev&style=flat-square&color=1a3a6a&labelColor=0d1117&label=profile+views"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a0e1a,100:0d1117&height=100&section=footer" width="100%"/>
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </div>
