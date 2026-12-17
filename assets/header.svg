@@ -1,55 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="rhriaziev header">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0D11" />
-      <stop offset="60%" stop-color="#0D1017" />
-      <stop offset="100%" stop-color="#111622" />
-    </linearGradient>
-    <radialGradient id="glow" cx="84%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#4F8EF7" stop-opacity="0.14" />
-      <stop offset="55%" stop-color="#4F8EF7" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#4F8EF7" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1B212C" />
-    </pattern>
-    <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
-    </linearGradient>
-    <mask id="gridMask">
-      <rect width="900" height="220" fill="url(#dotFade)" />
-    </mask>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="148" viewBox="0 0 860 148" role="img" aria-label="rhriaziev">
+  <rect x="0.5" y="0.5" width="859" height="147" rx="8" fill="#0A0A0B" stroke="#222226" />
+  <line x1="28" y1="36" x2="832" y2="36" stroke="#1A1A1E" stroke-width="1" />
 
-  <rect x="0.5" y="0.5" width="899" height="219" rx="12" fill="url(#bg)" stroke="#1F242C" />
-  <rect x="1" y="1" width="898" height="218" rx="11.5" fill="url(#dots)" mask="url(#gridMask)" />
-  <rect x="1" y="1" width="898" height="218" rx="11.5" fill="url(#glow)" />
+  <text x="28" y="23" fill="#52525B" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="11">rhriaziev</text>
+  <text x="832" y="23" text-anchor="end" fill="#52525B" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="11">UTC+3</text>
 
-  <path d="M 18 30 L 18 18 L 30 18" fill="none" stroke="#3A4252" stroke-width="1.5" stroke-linecap="square" />
-  <path d="M 882 190 L 882 202 L 870 202" fill="none" stroke="#3A4252" stroke-width="1.5" stroke-linecap="square" />
+  <text x="28" y="90" fill="#F4F4F5" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" font-weight="700" letter-spacing="-0.5">rhriaziev</text>
+  <rect x="218" y="64" width="11" height="27" rx="1" fill="#3F3F46" />
+  <text x="28" y="118" fill="#8A8F98" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="13.5">Roman — desktop tools, bots, web &amp; gamedev</text>
 
-  <circle cx="48" cy="40" r="3.5" fill="#34D399" />
-  <text x="61" y="44" fill="#8B949E" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="0.4">~/rhriaziev</text>
-  <text x="852" y="44" text-anchor="end" fill="#6B7280" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="0.4">UTC+3</text>
+  <g font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12">
+    <text x="646" y="76" fill="#52525B">lang</text>
+    <text x="832" y="76" text-anchor="end" fill="#A1A1AA">py · js · cpp · cs</text>
 
-  <line x1="44" y1="60" x2="856" y2="60" stroke="#181D26" stroke-width="1" />
+    <text x="646" y="97" fill="#52525B">next</text>
+    <text x="832" y="97" text-anchor="end" fill="#A1A1AA">go</text>
 
-  <text x="44" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">rhriaziev</text>
-  <text x="46" y="142" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0.2">Roman  ·  software developer</text>
-
-  <g transform="translate(44, 166)" font-family="ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="500">
-    <rect x="0" y="0" width="76" height="28" rx="6" fill="#131720" stroke="#232A36" />
-    <text x="38" y="18" text-anchor="middle" fill="#CBD5E1">Python</text>
-
-    <rect x="86" y="0" width="102" height="28" rx="6" fill="#131720" stroke="#232A36" />
-    <text x="137" y="18" text-anchor="middle" fill="#CBD5E1">JavaScript</text>
-
-    <rect x="198" y="0" width="56" height="28" rx="6" fill="#131720" stroke="#232A36" />
-    <text x="226" y="18" text-anchor="middle" fill="#CBD5E1">C++</text>
-
-    <rect x="264" y="0" width="50" height="28" rx="6" fill="#131720" stroke="#232A36" />
-    <text x="289" y="18" text-anchor="middle" fill="#CBD5E1">C#</text>
+    <text x="646" y="118" fill="#52525B">age</text>
+    <text x="832" y="118" text-anchor="end" fill="#A1A1AA">18</text>
   </g>
 </svg>
